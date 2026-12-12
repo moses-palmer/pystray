@@ -75,7 +75,7 @@ class Icon(object):
     #: notification.
     HAS_NOTIFICATION = True
 
-    #: The timeout, in secods, before giving up on waiting for the setup thread
+    #: The timeout, in seconds, before giving up on waiting for the setup thread
     #: when stopping the icon.
     SETUP_THREAD_TIMEOUT = 5.0
 
